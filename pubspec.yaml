@@ -1,0 +1,61 @@
+name: futureself_app
+description: "FutureSelf AI Flutter App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔥 CORE FEATURES
+  flutter_tts: ^3.8.5
+  share_plus: ^7.2.2
+  shared_preferences: ^2.2.2
+
+  # 🔥 UI
+  google_fonts: ^6.2.1
+
+  # 🔥 CAMERA + VOICE (STABLE)
+  camera: ^0.10.5+9   # 👉 +9 version stable (important fix)
+  speech_to_text: ^6.6.0
+  permission_handler: ^11.3.0
+
+  # 🔥 FACE DETECTION (SAFE)
+  google_mlkit_face_detection: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # 🔥 Icon + Splash
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  # 🔥 Assets (MUST EXIST)
+  assets:
+    - assets/icon.png
+    - assets/bg.png
+
+# 🔥 APP ICON CONFIG
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+
+# 🔥 SPLASH SCREEN CONFIG
+flutter_native_splash:
+  color: "#4e54c8"
+  image: "assets/icon.png"
+  android: true
+  ios: false
