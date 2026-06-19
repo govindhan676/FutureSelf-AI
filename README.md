@@ -1,17 +1,70 @@
-# futureself_app
+# FutureSelf AI
 
-A new Flutter project.
+## Overview
 
-## Getting Started
+FutureSelf AI is an intelligent academic assistant application developed for engineering students.
 
-This project is a starting point for a Flutter application.
+The application helps students access learning resources, improve technical skills, track progress, and receive AI-powered guidance for academic and career development.
 
-A few resources to get you started if this is your first Flutter project:
+The platform is designed to support students in placements, internships, projects, aptitude preparation, and technical learning.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- AI Academic Assistant
+- Student Dashboard
+- Learning Resources
+- Engineering Courses
+- Placement Preparation
+- Technical Skill Development
+- Internship Guidance
+- Progress Tracking
+- User Authentication
+- Mobile Friendly Interface
+
+---
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Firebase
+- AI Integration
+- Mobile Application Development
+
+---
+
+## Applications
+
+- Engineering Education
+- Placement Preparation
+- Career Development
+- Internship Support
+- Technical Learning
+
+---
+
+## Future Improvements
+
+- AI Chat Assistant
+- Resume Builder
+- Interview Preparation
+- Personalized Learning Paths
+- Project Recommendation System
+
+---
+
+## Author
+
+Govindhan S
+
+ECE Student
+
+Suguna Engineering College
+
+---
+
+### NEXTRON
+
+Engineering the Future 🚀
